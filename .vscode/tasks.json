@@ -1,0 +1,39 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "cppbuild",
+            "label": "C/C++: g++ build active file",
+            "command": "/usr/bin/g++",
+            "args": [
+                "-g",
+				"*.cc",  // 编译当前目录下所有.cc文件
+                "-o",
+
+                //"a.out",
+				//"/home/hcz0/code/09_ReactorV5_motify/a.out",//生成的可执行文件放哪儿
+                "${workspaceFolder}/09_ReactorV5_motify/a.out",
+                //
+                //
+                "-lpthread"  // 线程库链接放在最后
+            ],
+            "options": {
+
+ 				//"cwd": "${workspaceFolder}"  // 使用工作区目录
+                //"cwd": "/home/hcz0/code/09_ReactorV5_motify"//执行哪个文件
+                "cwd": "${workspaceFolder}/09_ReactorV5_motify" 
+                //
+                //
+            },
+            "problemMatcher": ["$gcc"],
+            "group": {
+				"kind": "build","isDefault": true
+            },
+            "detail": "编译器: /usr/bin/g++"
+        }
+    ]
+}
+
+
+    
+

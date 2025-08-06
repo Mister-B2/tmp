@@ -1,0 +1,32 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "g++ - 启动调试",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/a.out",  // 生成的可执行文件名
+      //"program": "${workspaceFolder}/09_ReactorV5_motify/TestTcpServer",假如在上一层
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${workspaceFolder}", //工作目录                   
+      "environment": [],
+      "externalConsole": false,
+      "MIMode": "gdb",
+      "setupCommands": [
+        {
+          "description": "为gdb启用整齐打印",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ],
+      "preLaunchTask": "C/C++: g++ build active file",//在启动调试前自动执行指定的编译任务
+                                                      //launch.json 和 tasks.json 之间的 “桥梁”
+      "miDebuggerPath": "/usr/bin/gdb",
+      "logging": {
+        "moduleLoad": false,
+        "trace": true
+      }
+    }
+  ]
+}
